@@ -109,6 +109,8 @@ BLOGS = blog.lees()
 home_v2.assets()
 blog.bouw(head, nav, foot, T, BASE, STORE)
 guides.bouw(head, T, BASE, {tl: blog.lees(tl) for tl in blog.TALEN})
+import bordvragen
+bordvragen.bouw(head, nav, foot, T)
 nl_home = home(T["nl"], "/", "/en/")
 Path('index.html').write_text(nl_home)
 Path('en/index.html').write_text(home(T["en"], "/en/", "/"))

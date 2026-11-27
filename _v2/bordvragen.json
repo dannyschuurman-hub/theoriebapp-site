@@ -1,0 +1,95 @@
+{
+ "uit": "Theorie B 1.0.3 (323d616), vragen.json; vraag en addertje: eigen zinnen uit maak_lijst.py (Contentteam, 27-11)",
+ "vragen": [
+  {
+   "id": "q134",
+   "bord": "C12",
+   "alt": "Rond wit bord met rode rand, met een motor en een auto",
+   "vraag": "Dit bord staat zonder onderbord langs de weg: valt een gewone bromfiets op twee wielen onder het verbod?",
+   "antwoord": "Nee.",
+   "addertje": "Een bromfiets telt in de wet niet als motorvoertuig.",
+   "bron": "RVV 1990, art. 1, begrip motorvoertuigen, en art. 62, bijlage 1, bord C12"
+  },
+  {
+   "id": "q132",
+   "bord": "C1",
+   "alt": "Rond wit bord met rode rand, zonder afbeelding",
+   "vraag": "Dit bord heeft geen onderbord en je gaat te voet verder: verbiedt dit bord jou om daar te lopen?",
+   "antwoord": "Nee.",
+   "addertje": "Het verbod geldt niet voor wie te voet gaat.",
+   "bron": "RVV 1990, art. 62, bijlage 1, bord C1"
+  },
+  {
+   "id": "q138",
+   "bord": "E1",
+   "alt": "Rond blauw bord met rode rand en een rode schuine streep",
+   "vraag": "Dit bord geldt hier en je wilt alleen een zware kast direct uitladen, zonder ander verbod op stilstaan: mag dat?",
+   "antwoord": "Ja.",
+   "addertje": "Direct laden of lossen is geen parkeren.",
+   "bron": "RVV 1990, art. 1, begrip parkeren, en art. 62, bijlage 1, bord E1"
+  },
+  {
+   "id": "q110",
+   "bord": "D1",
+   "alt": "Rond blauw bord met witte pijlen in een cirkel",
+   "vraag": "Bij de toegang tot een rotonde staat alleen dit bord, zonder haaientanden, andere borden of verkeerslichten: geeft dit bord zelf voorrang aan verkeer op de rotonde?",
+   "antwoord": "Nee, het regelt alleen de rijrichting.",
+   "addertje": "Staat er verder niets, dan gaan bestuurders van rechts voor.",
+   "bron": "RVV 1990, art. 62 en art. 15 lid 1, bijlage 1, bord D1"
+  },
+  {
+   "id": "q35",
+   "bord": "B1",
+   "alt": "Gele ruit met witte rand",
+   "vraag": "Je nadert dit bord bij een kruispunt en het verkeerslicht voor jouw richting is rood: wat doe je?",
+   "antwoord": "Je stopt voor het rode licht.",
+   "addertje": "Een verkeerslicht gaat boven een voorrangsbord.",
+   "bron": "RVV 1990, art. 64 en art. 68 lid 1 onder c, bijlage 1, bord B1"
+  },
+  {
+   "id": "q14",
+   "bord": "B7",
+   "alt": "Rood achthoekig bord met het woord STOP",
+   "vraag": "Je nadert dit bord bij een leeg kruispunt zonder verkeerslichten: moet je toch stoppen?",
+   "antwoord": "Ja, je moet stoppen.",
+   "addertje": "Stop is stop, ook als het kruispunt leeg is.",
+   "bron": "RVV 1990, art. 62, bijlage 1, bord B7"
+  },
+  {
+   "id": "q86",
+   "bord": "B6",
+   "alt": "Wit driehoekig bord met rode rand, punt omlaag",
+   "vraag": "Geeft dit bord op zichzelf ook voorrang aan een voetganger die op de kruisende weg loopt?",
+   "antwoord": "Nee, het bord gaat over bestuurders op de kruisende weg.",
+   "addertje": "Voor voetgangers kunnen andere regels gelden.",
+   "bron": "RVV 1990, art. 62, bijlage 1, bord B6"
+  },
+  {
+   "id": "q129",
+   "bord": "A1",
+   "alt": "Rond wit bord met rode rand en het getal 100",
+   "vraag": "Dit bord geldt en je rijdt met een personenauto en een aanhangwagen met een toegestane maximummassa van 1.500 kg: hoe hard mag je maximaal?",
+   "antwoord": "90 km/uur.",
+   "addertje": "Een hoger getal op het bord verhoogt jouw voertuiglimiet niet.",
+   "bron": "RVV 1990, art. 22 onder e en art. 63b lid 1, bijlage 1, bord A1"
+  },
+  {
+   "id": "q67",
+   "bord": "E1",
+   "alt": "Rond blauw bord met rode rand en een rode schuine streep",
+   "vraag": "Dit bord geldt hier en je ziet een duidelijk aangegeven parkeervak zonder andere beperkingen: mag je in dat vak parkeren?",
+   "antwoord": "Ja.",
+   "addertje": "In een vak dat voor parkeren is aangegeven, geldt het verbod niet.",
+   "bron": "RVV 1990, art. 62 en art. 65 lid 3, bijlage 1, bord E1"
+  },
+  {
+   "id": "q06",
+   "bord": "E1",
+   "alt": "Rond blauw bord met rode rand en een rode schuine streep",
+   "vraag": "Dit bord geldt aan jouw kant van de weg, zonder parkeervakken of uitzonderingen: mag je hier parkeren als je je alarmlichten aanzet?",
+   "antwoord": "Nee.",
+   "addertje": "Met je alarmlichten aan blijft het gewoon parkeren.",
+   "bron": "RVV 1990, art. 62 en art. 65 lid 2, bijlage 1, bord E1"
+  }
+ ]
+}
