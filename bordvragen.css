@@ -3,25 +3,33 @@
 .bord-kop{padding-top:64px;padding-bottom:40px;border-bottom:1px solid #17171740}
 .bord-kop h1{font-size:clamp(40px,6.4vw,80px);line-height:1.02;margin:20px 0 22px;text-wrap:balance;word-spacing:.1em}
 .bord-kop>p:last-child{font-size:19px;line-height:1.65;color:#555;max-width:560px}
-.bord-lijst{list-style:none;padding:0;margin-top:0;margin-bottom:64px}
+.bord-kop>.bord-kort{font-size:19px;line-height:1.65;color:#171717;max-width:640px;margin-bottom:16px}
+.bord-lijst{list-style:none;padding:0;margin-top:0;margin-bottom:0}
 .bord-vraag{display:grid;grid-template-columns:190px minmax(0,1fr);gap:48px;padding:52px 0;border-bottom:1px solid #17171726}
 .bord-beeld{align-self:start}
 .bord-beeld img{width:100%;height:auto;object-fit:contain}
-.bord-tekst h2{font-size:31px;line-height:1.18;letter-spacing:-.025em;word-spacing:.08em;margin:12px 0 24px}
+.bord-tekst h2{font-size:31px;line-height:1.18;letter-spacing:-.025em;word-spacing:.08em;margin:12px 0 14px}
+.bord-q{font-size:19px;line-height:1.55;margin-bottom:24px}
+.bord-pdf{width:min(920px,calc(100% - 64px));margin:0 auto;padding:52px 0 64px}
+.bord-pdf h2{font-size:31px;line-height:1.18;letter-spacing:-.025em;word-spacing:.08em;margin-bottom:12px}
+.bord-pdf p{font-size:17px;line-height:1.6;margin-bottom:24px}
+.bord-pdf a{display:inline-block;background:#171717;color:#fff;font-size:17px;font-weight:700;text-decoration:none;padding:17px 26px}
 .bord-antwoord{background:#f4fa58;padding:24px 28px}
 .bord-antwoord p{font-size:17px;line-height:1.6}
 .bord-antwoord .bord-ja{font-family:Inter Tight,sans-serif;font-weight:900;font-size:26px;line-height:1.2;letter-spacing:-.02em;word-spacing:.08em;margin-bottom:8px}
 .bord-bron{font-size:13px;line-height:1.6;color:#5c5a55;margin-top:14px}
 .bordvragen .mag-cta{width:min(920px,calc(100% - 64px));margin-inline:auto}.bordvragen .mag-cta img{height:auto;object-fit:contain}
 @media(max-width:700px){
-.bord-kop,.bord-lijst,.bordvragen .mag-cta{width:calc(100% - 40px)}
+.bord-kop,.bord-lijst,.bord-pdf,.bordvragen .mag-cta{width:calc(100% - 40px)}
 .bord-kop{padding-top:38px;padding-bottom:30px}
 .bord-kop h1{font-size:42px;margin:16px 0 18px}
-.bord-kop>p:last-child{font-size:17px}
-.bord-lijst{margin-bottom:40px}
+.bord-kop>p:last-child,.bord-kop>.bord-kort,.bord-q{font-size:17px}
+.bord-pdf{padding:36px 0 40px}
+.bord-pdf h2{font-size:24px}
 .bord-vraag{grid-template-columns:1fr;gap:22px;padding:36px 0}
 .bord-beeld{width:112px}
-.bord-tekst h2{font-size:24px;line-height:1.22;margin:10px 0 18px}
+.bord-tekst h2{font-size:24px;line-height:1.22;margin:10px 0 12px}
+.bord-q{margin-bottom:18px}
 .bord-antwoord{padding:20px}
 .bord-antwoord p{font-size:16px}
 .bord-antwoord .bord-ja{font-size:22px}

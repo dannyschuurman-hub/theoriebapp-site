@@ -1,8 +1,9 @@
 {
- "uit": "Theorie B 1.0.3 (323d616), vragen.json; vraag en addertje: eigen zinnen uit maak_lijst.py (Contentteam, 27-11)",
+ "uit": "Theorie B 1.0.3 (323d616), vragen.json; vraag en addertje: eigen zinnen uit maak_lijst.py (Contentteam, 27-11); kop: eigen zin voor de pagina (CEO Websites, 27-11)",
  "vragen": [
   {
    "id": "q134",
+   "kop": "Geldt bord C12 ook voor een bromfiets?",
    "bord": "C12",
    "alt": "Rond wit bord met rode rand, met een motor en een auto",
    "vraag": "Dit bord staat zonder onderbord langs de weg: valt een gewone bromfiets op twee wielen onder het verbod?",
@@ -12,6 +13,7 @@
   },
   {
    "id": "q132",
+   "kop": "Geldt het verbod van bord C1 ook voor voetgangers?",
    "bord": "C1",
    "alt": "Rond wit bord met rode rand, zonder afbeelding",
    "vraag": "Dit bord heeft geen onderbord en je gaat te voet verder: verbiedt dit bord jou om daar te lopen?",
@@ -21,6 +23,7 @@
   },
   {
    "id": "q138",
+   "kop": "Mag je uitladen waar bord E1 staat?",
    "bord": "E1",
    "alt": "Rond blauw bord met rode rand en een rode schuine streep",
    "vraag": "Dit bord geldt hier en je wilt alleen een zware kast direct uitladen, zonder ander verbod op stilstaan: mag dat?",
@@ -30,6 +33,7 @@
   },
   {
    "id": "q110",
+   "kop": "Geeft rotondebord D1 op zichzelf voorrang aan wie op de rotonde rijdt?",
    "bord": "D1",
    "alt": "Rond blauw bord met witte pijlen in een cirkel",
    "vraag": "Bij de toegang tot een rotonde staat alleen dit bord, zonder haaientanden, andere borden of verkeerslichten: geeft dit bord zelf voorrang aan verkeer op de rotonde?",
@@ -39,6 +43,7 @@
   },
   {
    "id": "q35",
+   "kop": "Wat doe je bij bord B1 als het licht rood is?",
    "bord": "B1",
    "alt": "Gele ruit met witte rand",
    "vraag": "Je nadert dit bord bij een kruispunt en het verkeerslicht voor jouw richting is rood: wat doe je?",
@@ -48,6 +53,7 @@
   },
   {
    "id": "q14",
+   "kop": "Moet je bij bord B7 ook stoppen als het kruispunt leeg is?",
    "bord": "B7",
    "alt": "Rood achthoekig bord met het woord STOP",
    "vraag": "Je nadert dit bord bij een leeg kruispunt zonder verkeerslichten: moet je toch stoppen?",
@@ -57,6 +63,7 @@
   },
   {
    "id": "q86",
+   "kop": "Geeft bord B6 ook voorrang aan een voetganger?",
    "bord": "B6",
    "alt": "Wit driehoekig bord met rode rand, punt omlaag",
    "vraag": "Geeft dit bord op zichzelf ook voorrang aan een voetganger die op de kruisende weg loopt?",
@@ -66,6 +73,7 @@
   },
   {
    "id": "q129",
+   "kop": "Hoe hard mag je bij een 100-bord met een aanhanger van maximaal 1.500 kg?",
    "bord": "A1",
    "alt": "Rond wit bord met rode rand en het getal 100",
    "vraag": "Dit bord geldt en je rijdt met een personenauto en een aanhangwagen met een toegestane maximummassa van 1.500 kg: hoe hard mag je maximaal?",
@@ -75,6 +83,7 @@
   },
   {
    "id": "q67",
+   "kop": "Mag je bij bord E1 in een parkeervak parkeren?",
    "bord": "E1",
    "alt": "Rond blauw bord met rode rand en een rode schuine streep",
    "vraag": "Dit bord geldt hier en je ziet een duidelijk aangegeven parkeervak zonder andere beperkingen: mag je in dat vak parkeren?",
@@ -84,6 +93,7 @@
   },
   {
    "id": "q06",
+   "kop": "Mag je bij bord E1 buiten een parkeervak parkeren met je alarmlichten aan?",
    "bord": "E1",
    "alt": "Rond blauw bord met rode rand en een rode schuine streep",
    "vraag": "Dit bord geldt aan jouw kant van de weg, zonder parkeervakken of uitzonderingen: mag je hier parkeren als je je alarmlichten aanzet?",
