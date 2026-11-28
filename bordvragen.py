@@ -1,8 +1,7 @@
 """Lijstpagina "10 bordvragen met een addertje" (NL), /bordvragen/.
 
 Inhoud staat in _v2/bordvragen.json: antwoord en bron komen uit vragen.json van de live app 1.0.3,
-vraag en addertje zijn eigen zinnen. Nog niet gelinkt vanuit de site en niet in sitemap of llms.txt:
-dat pas na Danny's ja op de pagina en het adres.
+vraag en addertje zijn eigen zinnen. Staat in de sitemap; nog niet gelinkt vanuit de site en niet in llms.txt.
 """
 import json, html
 from pathlib import Path

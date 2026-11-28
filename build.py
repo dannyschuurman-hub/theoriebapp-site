@@ -127,6 +127,7 @@ for p in pages:
     x += f' <url><loc>{BASE}{p}</loc><xhtml:link rel="alternate" hreflang="nl" href="{BASE}{a}"/><xhtml:link rel="alternate" hreflang="en" href="{BASE}{b}"/><xhtml:link rel="alternate" hreflang="x-default" href="{BASE}{a}"/></url>\n'
 x += guides.sitemap(BASE, blog.DATUM)
 x += blog.sitemap(BLOGS, BASE)
+x += f'<url><loc>{BASE}/bordvragen/</loc></url>\n'
 Path('sitemap.xml').write_text(x+'</urlset>\n')
 Path('robots.txt').write_text(f"User-agent: *\nAllow: /\nDisallow: /_v2/\nDisallow: /tests/\nSitemap: {BASE}/sitemap.xml\n")
 Path('.nojekyll').write_text("")
