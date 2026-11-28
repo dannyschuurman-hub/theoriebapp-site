@@ -11,7 +11,7 @@ PAD = '/bordvragen/'
 # Zelfde bestand als content/team/proef-tb-borden-2311/lijst/BORDEN-theorie-b.pdf
 PDF = '/assets/bordvragen/10-bordvragen-theorie-b.pdf'
 # Campagnelink voor deze pagina (App Store Connect, campagne site-borden)
-STORE = 'https://apps.apple.com/app/apple-store/id6834047508?pt=129787946&amp;ct=site-borden&amp;mt=8'
+STORE = 'https://apps.apple.com/nl/app/apple-store/id6834047508?pt=129787946&amp;ct=site-borden&amp;mt=8'
 TITEL = '10 bordvragen met een addertje | Theorie B'
 META = 'Tien vragen over verkeersborden voor je theorie-examen auto, elk met het antwoord, het addertje en de bron. Kies eerst zelf en kijk dan verder.'
 
