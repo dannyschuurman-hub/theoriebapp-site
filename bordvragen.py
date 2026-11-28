@@ -28,13 +28,12 @@ def bouw(head, nav, foot, T):
     s = head(t, TITEL, META, PAD, None, '<link rel="stylesheet" href="/bordvragen.css">')
     s += '<body class="magazine bordvragen"><a class="skip" href="#main">Naar de inhoud</a>' + nav(t) + '<main id="main">'
     s += ('<section class="bord-kop"><p class="kicker">De lijst</p><h1>10 bordvragen met een addertje</h1>'
-          '<p class="bord-kort"><strong>Kort antwoord:</strong> kijk bij elke vraag voor wie het bord geldt. '
-          'Let ook op wat er verder speelt, zoals een rood licht of een parkeervak, en op wat je precies doet, zoals laden of parkeren.</p>'
+          '<p class="bord-kort"><strong>Kort antwoord:</strong> kijk voor wie het bord geldt, wat je wilt doen en welke andere regels op die plek gelden.</p>'
           '<p>Kies eerst zelf. Onder elke vraag staan het antwoord, het addertje en de bron. '
           'Sla de pagina op en neem de vragen vlak voor je examen nog eens door.</p></section>')
     s += '<ol class="bord-lijst">' + ''.join(kaart(n, len(vragen), v) for n, v in enumerate(vragen, 1)) + '</ol>'
     mb = f'{Path("." + PDF).stat().st_size / 1_000_000:.1f}'.replace('.', ',')
-    s += ('<section class="bord-pdf"><h2>De lijst als pdf</h2><p>Alle tien vragen met het antwoord, het addertje en de bron in één bestand.</p>'
+    s += ('<section class="bord-pdf"><h2>De 10 bordvragen als pdf</h2><p>Bij elke vraag vind je het antwoord, het addertje en de bron.</p>'
           f'<a href="{PDF}" download>Download de pdf ({mb} MB)</a></section>')
     s += (f'<section class="mag-cta"><div><p class="kicker">Verder oefenen</p><h2>Oefen ze allemaal in de app.</h2>'
           f'<p>225 eigen oefenvragen, elk met uitleg en een bron.</p><p class="cta-small">Theorie B voor iPhone · Onafhankelijk van het CBR</p></div>'

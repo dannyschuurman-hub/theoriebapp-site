@@ -13,7 +13,7 @@
   },
   {
    "id": "q132",
-   "kop": "Geldt het verbod van bord C1 ook voor voetgangers?",
+   "kop": "Geldt bord C1 ook als je te voet bent?",
    "bord": "C1",
    "alt": "Rond wit bord met rode rand, zonder afbeelding",
    "vraag": "Dit bord heeft geen onderbord en je gaat te voet verder: verbiedt dit bord jou om daar te lopen?",
@@ -33,7 +33,7 @@
   },
   {
    "id": "q110",
-   "kop": "Geeft rotondebord D1 op zichzelf voorrang aan wie op de rotonde rijdt?",
+   "kop": "Heb je door bord D1 voorrang op de rotonde?",
    "bord": "D1",
    "alt": "Rond blauw bord met witte pijlen in een cirkel",
    "vraag": "Bij de toegang tot een rotonde staat alleen dit bord, zonder haaientanden, andere borden of verkeerslichten: geeft dit bord zelf voorrang aan verkeer op de rotonde?",
@@ -63,7 +63,7 @@
   },
   {
    "id": "q86",
-   "kop": "Geeft bord B6 ook voorrang aan een voetganger?",
+   "kop": "Geldt bord B6 ook voor een voetganger op de kruisende weg?",
    "bord": "B6",
    "alt": "Wit driehoekig bord met rode rand, punt omlaag",
    "vraag": "Geeft dit bord op zichzelf ook voorrang aan een voetganger die op de kruisende weg loopt?",
@@ -73,7 +73,7 @@
   },
   {
    "id": "q129",
-   "kop": "Hoe hard mag je bij een 100-bord met een aanhanger van maximaal 1.500 kg?",
+   "kop": "Hoe hard mag je bij een 100-bord met een aanhanger die maximaal 1.500 kg mag wegen?",
    "bord": "A1",
    "alt": "Rond wit bord met rode rand en het getal 100",
    "vraag": "Dit bord geldt en je rijdt met een personenauto en een aanhangwagen met een toegestane maximummassa van 1.500 kg: hoe hard mag je maximaal?",
@@ -93,7 +93,7 @@
   },
   {
    "id": "q06",
-   "kop": "Mag je bij bord E1 buiten een parkeervak parkeren met je alarmlichten aan?",
+   "kop": "Mag je met alarmlichten aan buiten een parkeervak parkeren bij bord E1?",
    "bord": "E1",
    "alt": "Rond blauw bord met rode rand en een rode schuine streep",
    "vraag": "Dit bord geldt aan jouw kant van de weg, zonder parkeervakken of uitzonderingen: mag je hier parkeren als je je alarmlichten aanzet?",
