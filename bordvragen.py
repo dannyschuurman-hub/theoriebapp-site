@@ -1,7 +1,7 @@
 """Lijstpagina "10 bordvragen met een addertje" (NL), /bordvragen/.
 
 Inhoud staat in _v2/bordvragen.json: antwoord en bron komen uit vragen.json van de live app 1.0.3,
-vraag en addertje zijn eigen zinnen. Staat in de sitemap; nog niet gelinkt vanuit de site en niet in llms.txt.
+vraag en addertje zijn eigen zinnen. Staat in de sitemap en in llms.txt (voorstel dagploeg 30-11); nog niet gelinkt vanuit de site.
 """
 import json, html
 from pathlib import Path
@@ -22,10 +22,17 @@ def kaart(n, totaal, v):
     return f'''<li class="bord-vraag" id="vraag-{n}"><div class="bord-beeld"><img src="/assets/bordvragen/{v['bord']}.png" width="800" height="800" alt="{esc(v['alt'])}"{' loading="lazy"' if n > 2 else ''}></div><div class="bord-tekst"><p class="kicker">Vraag {n} van {totaal}</p><h2>{esc(v['kop'])}</h2><p class="bord-q">{esc(v['vraag'])}</p><div class="bord-antwoord"><p class="bord-ja">{esc(v['antwoord'])}</p><p>{esc(v['addertje'])}</p></div><p class="bord-bron">Bron: {esc(v['bron'])}</p></div></li>'''
 
 
-def bouw(head, nav, foot, T):
+def bouw(head, nav, foot, T, base):
     vragen = json.loads(Path('_v2/bordvragen.json').read_text(encoding='utf-8'))['vragen']
     t = dict(T['nl'], store=STORE)
-    s = head(t, TITEL, META, PAD, None, '<link rel="stylesheet" href="/bordvragen.css">')
+    ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': '10 bordvragen met een addertje', 'url': base + PAD,
+          'inLanguage': 'nl', 'numberOfItems': len(vragen),
+          'itemListElement': [{'@type': 'ListItem', 'position': n, 'url': f'{base}{PAD}#vraag-{n}',
+                               'item': {'@type': 'Question', 'name': v['vraag'],
+                                        'acceptedAnswer': {'@type': 'Answer', 'text': v['antwoord'] + ' ' + v['addertje']}}}
+                              for n, v in enumerate(vragen, 1)]}
+    ldtag = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
+    s = head(t, TITEL, META, PAD, None, '<link rel="stylesheet" href="/bordvragen.css">' + ldtag)
     s += '<body class="magazine bordvragen"><a class="skip" href="#main">Naar de inhoud</a>' + nav(t) + '<main id="main">'
     s += ('<section class="bord-kop"><p class="kicker">De lijst</p><h1>10 bordvragen met een addertje</h1>'
           '<p class="bord-kort"><strong>Kort antwoord:</strong> kijk voor wie het bord geldt, wat je wilt doen en welke andere regels op die plek gelden.</p>'

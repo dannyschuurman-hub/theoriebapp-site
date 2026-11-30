@@ -110,7 +110,7 @@ home_v2.assets()
 blog.bouw(head, nav, foot, T, BASE, STORE)
 guides.bouw(head, T, BASE, {tl: blog.lees(tl) for tl in blog.TALEN})
 import bordvragen
-bordvragen.bouw(head, nav, foot, T)
+bordvragen.bouw(head, nav, foot, T, BASE)
 nl_home = home(T["nl"], "/", "/en/")
 Path('index.html').write_text(nl_home)
 Path('en/index.html').write_text(home(T["en"], "/en/", "/"))
@@ -154,7 +154,8 @@ Path('llms.txt').write_text(f"""# Theorie B
 - [Privacy (English)]({BASE}/en/privacy/)
 - [Verkeersregels uitgelegd (Nederlands)]({BASE}/blog/): korte uitleg per verkeersregel met wetsartikel en oefenvraag.
 - [Dutch traffic rules explained (English)]({BASE}/en/blog/): short explanations of Dutch traffic rules for the car theory test, with the law article and a practice question.
-{guides.llms(BASE)}- [App Store]({STORE})
+{guides.llms(BASE)}- [10 bordvragen met een addertje (Nederlands)]({BASE}/bordvragen/): tien vragen over verkeersborden, elk met het antwoord, het addertje en de bron, ook als pdf.
+- [App Store]({STORE})
 """)
 
 with open("llms.txt", "a") as f:
