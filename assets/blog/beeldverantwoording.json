@@ -22,7 +22,14 @@
     "maximumsnelheid-in-erf": "Auto in een woonerf met klinkers en plantenbakken, geen borden.",
     "rechts-inhalen-op-rotonde": "Twee auto’s op eigen rijstroken op een rotonde, de buitenste ligt voor.",
     "instappen-bij-bushalte": "Persoon stapt van achteren gezien in een auto bij een geblokte haltemarkering.",
-    "alcohol-beginnende-bestuurder": "Autosleutel en glas water op een cafétafel, geparkeerde auto buiten."
+    "alcohol-beginnende-bestuurder": "Autosleutel en glas water op een cafétafel, geparkeerde auto buiten.",
+    "tram-van-links-voorrang": "Auto wacht op een kruispunt voor een tram die van links komt.",
+    "auto-over-fietsstrook": "File links van een doorgetrokken streep, fietser op de fietsstrook.",
+    "gordel-achterin": "Volwassene op de achterbank klikt de gordel vast, gezicht buiten beeld.",
+    "welke-auto-op-autoweg": "Auto op een autoweg met dubbele middenstreep buiten de stad.",
+    "parkeren-in-erf": "Auto in een gemarkeerd parkeervak in een woonerf.",
+    "rijstrook-kiezen": "Auto in de rechterrijstrook, linkerstrook leeg.",
+    "maximumsnelheid-bebouwde-kom": "Auto in een woonstraat binnen de bebouwde kom."
   },
   "sources": {
     "geel-verkeerslicht-stoppen": "ab08850b-f9bf-4021-bcae-d247113eaa06",
