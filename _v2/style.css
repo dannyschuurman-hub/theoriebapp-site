@@ -165,3 +165,5 @@ html.motion .flash{animation:th-flash linear both;animation-timeline:--hero;anim
 .topic-type{border-radius:0}
 .score-card{transform:none;border-radius:0}
 .home-magazine .image-arrow{display:none}
+
+@media(max-width:340px){html[lang=en] .home-v2 .mag-nav,html[lang=en] .mag-nav{padding-inline:12px;gap:6px}html[lang=en] .mag-nav nav{gap:4px}html[lang=en] .mag-nav nav a.nav-app{padding-inline:8px}}
