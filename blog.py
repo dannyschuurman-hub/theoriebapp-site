@@ -105,6 +105,19 @@ def md(body, taal='nl'):
     return '\n'.join(out)
 
 
+def overzicht(tekst):
+    """Optioneel overzicht op een onderwerppagina: kopjes (##), alinea's, lijstjes (- ) en links [tekst](/pad/)."""
+    if not tekst: return ''
+    link = lambda t: re.sub(r'\[([^\]]+)\]\((/[^)\s]*|https://[^)\s]+)\)', r'<a href="\2">\1</a>', inline(t))
+    out = []
+    for blok in re.split(r'\n\s*\n', tekst.strip()):
+        regels = blok.splitlines()
+        if blok.startswith('## '): out.append('<h2>' + link(blok[3:]) + '</h2>')
+        elif all(r.startswith('- ') for r in regels): out.append('<ul>' + ''.join('<li>' + link(r[2:]) + '</li>' for r in regels) + '</ul>')
+        else: out.append('<p>' + link(' '.join(regels)) + '</p>')
+    return '<section class="wrap hub-overview"><div class="prose">' + '\n'.join(out) + '</div></section>'
+
+
 def kort_meta(m, grens=155):
     # SEO 22-11: meta-description max 155 tekens, afkappen op een woordgrens
     if len(m) <= grens: return m
@@ -188,7 +201,7 @@ def bouw(head, nav, foot, T, BASE, STORE):
             subset = [b for b in blogs if b['topic'] == i]; name = hubnaam(i, taal)
             hub_alt = hub(i, andere) if any(b['topic'] == i for b in alle[andere]) else None
             meta = kort_meta(HUBS[i][taal]['meta'] or HUBS[i][taal]['intro'] or HUBS[i]['nl']['meta'])
-            content = f'<section class="wrap hub-heading"><a class="back" href="{BASIS[taal]}">{t["alle"]}</a><p class="kicker">{t["onderwerp"]} / {i:02d}</p><h1>{esc(name)}</h1><p class="hub-intro">{esc(HUBS[i][taal]["intro"])}</p><span class="edition">{len(subset)} {t["artikelen"]}</span></section><section class="wrap articles"><div class="card-grid">' + ''.join(card(b) for b in subset) + '</div></section>' + cta(store, taal, i)
+            content = f'<section class="wrap hub-heading"><a class="back" href="{BASIS[taal]}">{t["alle"]}</a><p class="kicker">{t["onderwerp"]} / {i:02d}</p><h1>{esc(name)}</h1><p class="hub-intro">{esc(HUBS[i][taal]["intro"])}</p><span class="edition">{len(subset)} {t["artikelen"]}</span></section>' + overzicht(HUBS[i][taal].get('overzicht')) + '<section class="wrap articles"><div class="card-grid">' + ''.join(card(b) for b in subset) + '</div></section>' + cta(store, taal, i)
             write(hub(i, taal), shell(taal, kort_titel(name), meta, hub(i, taal), hub_alt, [{'@type': 'CollectionPage', 'name': name, 'inLanguage': taal, 'url': BASE + hub(i, taal), 'mainEntity': {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': j + 1, 'url': BASE + url(b), 'name': b['titel']} for j, b in enumerate(subset)]}}], content, head, T))
         for b in blogs:
             q = questions[b['qid']]; related = sorted([a for a in blogs if a is not b], key=lambda a: a['topic'] != b['topic'])[:3]

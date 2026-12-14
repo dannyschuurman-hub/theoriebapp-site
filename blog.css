@@ -39,3 +39,4 @@
 /* 27-11: App Store-knop niet afsnijden op telefoon; voettekst onder elkaar tussen 601 en 1000 breed */
 .mag-cta img{height:auto}
 @media(min-width:601px) and (max-width:1000px){.mag-footer{grid-template-columns:1fr;gap:24px}.mag-footer nav{justify-content:start;flex-wrap:wrap;gap:16px 28px}}
+.hub-overview{padding-top:36px}.hub-overview .prose{max-width:730px}.hub-overview .prose h2{font-size:28px;margin:34px 0 14px}.hub-overview .prose h2:first-child{margin-top:0}.hub-overview .prose ul{margin:0 0 25px;padding-left:22px;font-size:18px;line-height:1.75;color:#393834}.hub-overview .prose li{margin-bottom:8px}.hub-overview+.articles{padding-top:40px}@media(max-width:600px){.hub-overview .prose ul{font-size:17px}}
