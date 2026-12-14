@@ -137,11 +137,19 @@ def shell(taal, title, desc, path, alt, ld, content, head, T, image=None, publis
     return s + f'<body class="magazine"><a class="skip" href="#main">{L[taal]["skip"]}</a>' + nav(T[taal], alt) + '<main id="main">' + content + '</main>' + foot(T[taal]) + '</body></html>'
 
 
+def bordbeeld(q):
+    # vragen met een verkeersbord verwijzen naar "dit bord", dus het bord moet erbij staan
+    b = q.get('sign')
+    if not b or not (Path(__file__).parent / 'assets/bordvragen' / f'{b}.png').exists():
+        return ''
+    return f'<img src="/assets/bordvragen/{b}.png" width="160" height="160" alt="{esc(b)}" loading="lazy" style="width:160px;height:auto">'
+
+
 def quiz(q, taal):
     t = L[taal]
     options = ''.join(f'<button type="button" class="answer" aria-pressed="false" data-correct="{str(i == q["correct"]).lower()}"><span>{chr(65 + i)}</span>{esc(o)}</button>' for i, o in enumerate(q['options'][taal]))
     answer = q['options'][taal][q['correct']]
-    return f'''<section class="quiz" aria-labelledby="quiz-title" data-goed="{esc(t['goed'])}" data-fout="{esc(t['fout'])}"><p class="kicker">{t['quiz']}</p><h2 id="quiz-title">{esc(q['question'][taal])}</h2><div class="answers">{options}</div><div class="feedback" role="status" hidden><strong class="verdict"></strong><p>{esc(q['explanation'][taal])}</p><p class="law">{esc(q['law'])}</p></div><noscript><details><summary>{t['bekijk']}</summary><p>{esc(answer)} {esc(q['explanation'][taal])}</p><p>{esc(q['law'])}</p></details></noscript></section>'''
+    return f'''<section class="quiz" aria-labelledby="quiz-title" data-goed="{esc(t['goed'])}" data-fout="{esc(t['fout'])}"><p class="kicker">{t['quiz']}</p><h2 id="quiz-title">{esc(q['question'][taal])}</h2>{bordbeeld(q)}<div class="answers">{options}</div><div class="feedback" role="status" hidden><strong class="verdict"></strong><p>{esc(q['explanation'][taal])}</p><p class="law">{esc(q['law'])}</p></div><noscript><details><summary>{t['bekijk']}</summary><p>{esc(answer)} {esc(q['explanation'][taal])}</p><p>{esc(q['law'])}</p></details></noscript></section>'''
 
 
 def _opruimen(actief):
