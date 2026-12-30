@@ -27,6 +27,8 @@
 - [Verantwoord rijden](https://theoriebapp.nl/blog/onderwerp/verantwoord-rijden/)
 - [Wetgeving](https://theoriebapp.nl/blog/onderwerp/wetgeving/)
 - [Voertuigkennis](https://theoriebapp.nl/blog/onderwerp/voertuigkennis/)
+- [Rijhulpsystemen](https://theoriebapp.nl/blog/onderwerp/rijhulpsystemen/)
+- [Geen dodehoeksignaal: wat doe je eerst?](https://theoriebapp.nl/blog/dodehoekwaarschuwing-geen-signaal/): Controleer zelf of de strook vrij is. Bij het wisselen laat je al het overige verkeer voorgaan, ook als het waarschuwingslampje uit blijft.
 - [Verschillende banden op één as: mag dat?](https://theoriebapp.nl/blog/banden-zelfde-as-maataanduiding/): Op dezelfde as moet de maataanduiding gelijk zijn. Bij gebruik van een noodwiel of reservewiel geldt een uitzondering.
 - [Voorste zijruiten tinten: hoe donker mag het?](https://theoriebapp.nl/blog/voorste-zijruiten-tinten-55-procent/): De voorruit en de zijruiten naast de bestuurderszitplaats moeten minstens 55% licht doorlaten. Beoordeel de lichtdoorlaat van het glas en de folie samen.
 - [Auto met caravan: welke rijstroken mag je gebruiken?](https://theoriebapp.nl/blog/caravan-zeven-meter-rijstroken/): Op een autosnelweg met drie of meer rijstroken gebruik je met een combinatie langer dan 7 meter alleen de twee meest rechtse. Moet je voorsorteren, dan geldt die beperking niet.
@@ -82,6 +84,8 @@
 - [Responsible driving](https://theoriebapp.nl/en/blog/topic/responsible-driving/)
 - [Legislation](https://theoriebapp.nl/en/blog/topic/legislation/)
 - [Vehicle knowledge](https://theoriebapp.nl/en/blog/topic/vehicle-knowledge/)
+- [Driver assistance](https://theoriebapp.nl/en/blog/topic/driver-assistance/)
+- [No blind spot warning: what do you do first?](https://theoriebapp.nl/en/blog/blind-spot-warning-no-alert/): Check for a clear gap yourself. You must still let other traffic go first when changing lanes, even with no warning light.
 - [Different tyres on the same axle: is it allowed?](https://theoriebapp.nl/en/blog/tyre-size-same-axle/): The size markings must match across each axle. There is an exception when a temporary or spare wheel is fitted.
 - [Tinting your front side windows: how dark is allowed?](https://theoriebapp.nl/en/blog/front-side-window-tint-light-transmission/): The windscreen and side windows beside the driver’s seat must transmit at least 55% of light. Check the glass and any tint film together.
 - [Car with a caravan: which lanes may you use?](https://theoriebapp.nl/en/blog/caravan-over-seven-metres-motorway-lanes/): On a motorway carriageway with at least three lanes, a combination longer than 7 metres is limited to the two rightmost lanes. There is an exception when you need to get into position for your route.
