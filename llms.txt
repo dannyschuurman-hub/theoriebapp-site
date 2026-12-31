@@ -28,6 +28,7 @@
 - [Wetgeving](https://theoriebapp.nl/blog/onderwerp/wetgeving/)
 - [Voertuigkennis](https://theoriebapp.nl/blog/onderwerp/voertuigkennis/)
 - [Rijhulpsystemen](https://theoriebapp.nl/blog/onderwerp/rijhulpsystemen/)
+- [Adaptieve cruisecontrol: is de ingestelde afstand genoeg?](https://theoriebapp.nl/blog/adaptieve-cruisecontrol-volgafstand/): Kies zelf een volgafstand die past bij het verkeer, het weer en je zicht. Staat de cruisecontrol te dicht op je voorligger, vergroot dan de ruimte.
 - [Geen dodehoeksignaal: wat doe je eerst?](https://theoriebapp.nl/blog/dodehoekwaarschuwing-geen-signaal/): Controleer zelf of de strook vrij is. Bij het wisselen laat je al het overige verkeer voorgaan, ook als het waarschuwingslampje uit blijft.
 - [Verschillende banden op één as: mag dat?](https://theoriebapp.nl/blog/banden-zelfde-as-maataanduiding/): Op dezelfde as moet de maataanduiding gelijk zijn. Bij gebruik van een noodwiel of reservewiel geldt een uitzondering.
 - [Voorste zijruiten tinten: hoe donker mag het?](https://theoriebapp.nl/blog/voorste-zijruiten-tinten-55-procent/): De voorruit en de zijruiten naast de bestuurderszitplaats moeten minstens 55% licht doorlaten. Beoordeel de lichtdoorlaat van het glas en de folie samen.
@@ -85,6 +86,7 @@
 - [Legislation](https://theoriebapp.nl/en/blog/topic/legislation/)
 - [Vehicle knowledge](https://theoriebapp.nl/en/blog/topic/vehicle-knowledge/)
 - [Driver assistance](https://theoriebapp.nl/en/blog/topic/driver-assistance/)
+- [Adaptive cruise control: is the set distance enough?](https://theoriebapp.nl/en/blog/adaptive-cruise-control-following-gap/): Choose a gap that suits the traffic, weather and visibility. If adaptive cruise control is keeping you too close to the vehicle ahead, give yourself more room.
 - [No blind spot warning: what do you do first?](https://theoriebapp.nl/en/blog/blind-spot-warning-no-alert/): Check for a clear gap yourself. You must still let other traffic go first when changing lanes, even with no warning light.
 - [Different tyres on the same axle: is it allowed?](https://theoriebapp.nl/en/blog/tyre-size-same-axle/): The size markings must match across each axle. There is an exception when a temporary or spare wheel is fitted.
 - [Tinting your front side windows: how dark is allowed?](https://theoriebapp.nl/en/blog/front-side-window-tint-light-transmission/): The windscreen and side windows beside the driver’s seat must transmit at least 55% of light. Check the glass and any tint film together.
